@@ -5,6 +5,7 @@
 ### Group Members & their wiki links
 
 * **Priyanka Maruthi**- https://github.com/Maruthi158/QuoteMaker/wiki/Priyanka
+* **Tejaswi Avula**- 
 
 ### Way of work:
 
