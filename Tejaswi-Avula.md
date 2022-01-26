@@ -1,5 +1,7 @@
 
 # Weekly Progress :
+
+* Tuesday, January 25, 2022: I have searched about what is auth0 [About autho](https://auth0.com/docs/get-started/auth0-overview) and I have signed up the auth0 by using a google account [Auth0 signup](https://manage.auth0.com/dashboard/us/dev-nk--qs5o/)
 * Wednesday, January 19, 2022: I have worked on setting Group repo, Milestones, and wiki
 * Monday, January 17, 2022: This week I have finalized my project to do in the GDP-II
 * Friday, January 14, 2022: I have finalized my teammate to do the project
