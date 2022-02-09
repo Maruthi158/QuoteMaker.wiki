@@ -1,7 +1,7 @@
 
 # Weekly Progress :
 
-* Friday, February 4, 2022: Working on the frontend and tried to push the code to the below link [Backend](https://github.com/tejaavula/QuoteMaker)
+* Friday, February 4, 2022: Working on the Backend and tried to push the code to the below link [Backend](https://github.com/tejaavula/QuoteMaker)
 
 * Monday, January 31, 2022: Working on login for the application and I have referred some of the websites to build the registration page but still I am going through errors . one of the website that  I have referred is [https://dev.to/crackingdemon/register-and-login-system-in-mern-stack-1n98](https://dev.to/crackingdemon/register-and-login-system-in-mern-stack-1n98)
 
