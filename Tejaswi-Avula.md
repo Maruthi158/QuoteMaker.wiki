@@ -1,6 +1,10 @@
 
 # Weekly Progress :
 
+* Wednesday, February 9, 2022: working on the landing page for the application
+
+* Monday, February 7, 2022 : Working on issues while pushing the code to github
+
 * Friday, February 4, 2022: Working on the Backend and tried to push the code to the below link [Backend](https://github.com/tejaavula/QuoteMaker)
 
 * Wednesday, February 2, 2022: completed the Auto verification
