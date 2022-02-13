@@ -1,15 +1,19 @@
 
 # Weekly Progress :
 
+* Sunday, February 13, 2022 : Working on the Frontend my quotes page
+
+* Saturday, February 12, 2022: Trying to push the front end to GitHub but still facing the errors
+
 * Wednesday, February 9, 2022: working on the landing page for the application
 
-* Monday, February 7, 2022 : Working on issues while pushing the code to github
+* Monday, February 7, 2022: Working on issues while pushing the code to GitHub
 
 * Friday, February 4, 2022: Working on the Backend and tried to push the code to the below link [Backend](https://github.com/tejaavula/QuoteMaker)
 
 * Wednesday, February 2, 2022: completed the Auto verification
 
-* Monday, January 31, 2022: Working on login for the application and I have referred some of the websites to build the registration page but still I am going through errors . one of the websites that  I have referred is [https://dev.to/crackingdemon/register-and-login-system-in-mern-stack-1n98](https://dev.to/crackingdemon/register-and-login-system-in-mern-stack-1n98)
+* Monday, January 31, 2022: Working on login for the application and I have referred some of the websites to build the registration page but still I am going through errors . one of the websites that  I have referred to is [https://dev.to/crackingdemon/register-and-login-system-in-mern-stack-1n98](https://dev.to/crackingdemon/register-and-login-system-in-mern-stack-1n98)
 
 * Tuesday, January 25, 2022: I have searched about what is auth0 [About autho](https://auth0.com/docs/get-started/auth0-overview) and I have signed up the auth0 by using a google account [Auth0 signup](https://manage.auth0.com/dashboard/us/dev-nk--qs5o/)
 
