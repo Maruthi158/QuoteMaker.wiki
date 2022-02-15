@@ -1,4 +1,14 @@
 ## Tracking weekly progress:
+* **Monday February 14 2022** --> I along with my teammate tejaswi avula have explored about the static analysis tools and API documentation sites,unit test frame works for our stack and submitted the assignment.
+
+* **Saturday February 12 2022** --> I have worked on pushing the frontend to github and deploying that in heroku and started working on Designing the home page of our application.
+link to the front end : https://quotemakerfrontend.herokuapp.com/
+
+* **Friday February 11 2022** --> I have worked on pushing the basic backend application to Heroku so that we wanted to make sure the apps are correctly hosted with the information
+link to the backend : https://quotemakerbackend.herokuapp.com/
+
+* **Wednesday February 09 2022** --> I have worked on building the basic react app so that later i can change according to our functionality and requirements.
+
 * **Saturday February 05 2022** --> I have worked on establishing the webserver using Node.js and the API's to read the data by using sample json data file and successfully created the backend with json data .Also used postman to test the API's to verify the data is getting retrieved in the correct format.
 
 * **Friday February 04 2022** --> I have followed the instructions from Dr.Case to complete the peer review and worked on completing the assignment to generate the documentation website and host the page in the GitHub
