@@ -1,7 +1,10 @@
 
 # Weekly Progress :
 
-* Sunday, February 13, 2022 : Working on the Frontend my quotes page
+* Tuesday, February 15, 2022: Facing issues when I am trying to push the code into GitHub and there are proxy errors while connecting front end and backend
+* Monday, February 14, 2022: Working on connecting frontend and backend
+
+* Sunday, February 13, 2022: Working on the Frontend my quotes page
 
 * Saturday, February 12, 2022: Trying to push the front end to GitHub but still facing the errors
 
