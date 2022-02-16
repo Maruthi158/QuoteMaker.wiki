@@ -1,8 +1,10 @@
 ## Tracking weekly progress:
+* **Tuesday February 15 2022** --> I along with my teammate tejaswi avula have worked on the front-end design for our application and pushed the latest changes to github and deployed it in heroku.
+
 * **Monday February 14 2022** --> I along with my teammate tejaswi avula have explored about the static analysis tools and API documentation sites,unit test frame works for our stack and submitted the assignment.
 
 * **Saturday February 12 2022** --> I have worked on pushing the frontend to github and deploying that in heroku and started working on Designing the home page of our application.
-link to the front end : https://quotemakerfrontend.herokuapp.com/
+
 
 * **Friday February 11 2022** --> I have worked on pushing the basic backend application to Heroku so that we wanted to make sure the apps are correctly hosted with the information
 link to the backend : https://quotemakerbackend.herokuapp.com/
