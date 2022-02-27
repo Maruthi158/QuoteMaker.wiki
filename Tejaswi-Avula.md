@@ -1,6 +1,22 @@
 
 # Weekly Progress :
 
+* Sunday, February 27, 2022: Successfully pushed both frontend and backend to GitHub.
+
+* Friday, February 25, 2022 : Learned and implemented how do we do unit test and integration testing we have implemented it through mocha
+
+* Wednesday, February 23, 2022: Working on my quote pages where we do crud operations 
+
+* Tuesday, February 22, 2022: Learned how do we deploy pipeline the pipelines to Heroku and still facing the issues to push the code to GitHub from my account
+
+* Monday, February 21, 2022: Learned how do we add badges to the code 
+
+* Sunday, February 20, 2022: Connection to MongoDB was a success
+
+* Friday, February 18, 2022: Working on Autho for the app that we are building
+
+* Wednesday, February 16, 2022: Still trying to fix the issues with Github
+
 * Tuesday, February 15, 2022: Facing issues when I am trying to push the code into GitHub and there are proxy errors while connecting front end and backend
 * Monday, February 14, 2022: Working on connecting frontend and backend
 
