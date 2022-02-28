@@ -1,6 +1,8 @@
 
 # Weekly Progress :
 
+* Monday, February 28 , 2022: I am working on proxy errors when we connect the front end and backend 
+
 * Sunday, February 27, 2022: Successfully pushed both frontend and backend to GitHub.
 
 * Friday, February 25, 2022 : Learned and implemented how do we do unit test and integration testing we have implemented it through mocha
