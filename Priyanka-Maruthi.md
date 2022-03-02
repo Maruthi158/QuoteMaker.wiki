@@ -1,5 +1,9 @@
 ## Tracking weekly progress:
-* **Tuesday February 15 2022** --> I along with my teammate tejaswi avula have worked on the front-end design for our application and pushed the latest changes to github and deployed it in heroku.
+* **Friday February 18 2022** --> I have fixed the github issues and pushed the latest code to github and deployed it in heroku
+
+* **Wednesday February 16 2022** --> I along with my teammate tejaswi avula have worked on the front-end design for our application and trying to push the latest changes to github .
+
+* **Tuesday February 15 2022** --> I along with my teammate tejaswi avula have worked on the front-end design for our application.
 
 * **Monday February 14 2022** --> I along with my teammate tejaswi avula have explored about the static analysis tools and API documentation sites,unit test frame works for our stack and submitted the assignment.
 
