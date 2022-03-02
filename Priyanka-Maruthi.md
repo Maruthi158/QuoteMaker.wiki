@@ -1,5 +1,13 @@
 ## Tracking weekly progress:
-* **Friday February 18 2022** --> I have fixed the github issues and pushed the latest code to github and deployed it in heroku
+* **Tuesday March 01 2022** --> I and my teammate had a team meeting and figured out on how to have a connectivity with backend and frontend
+
+* **Monday February 28 2022** --> I have worked on the myQuotes to retrieve all the quotes into the frontend.
+
+* **Friday February 25 2022** --> I have worked on the assignment to add some intial sample test cases using Mocha frame work for node.js and we used c8 for code coverage to generate the reports but we were facing issues of not generating any reports.
+
+* **Monday February 21 2022** --> As per the reviews and comments i have added badges to our github repository.
+
+* **Friday February 18 2022** --> I have fixed the github issues and pushed the latest code to github and deployed it in heroku.I have worked on completion of the assignment to create the github actions,codacy analysis,synk implementation and heroku deployment pipelines
 
 * **Wednesday February 16 2022** --> I along with my teammate tejaswi avula have worked on the front-end design for our application and trying to push the latest changes to github .
 
