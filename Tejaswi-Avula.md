@@ -1,7 +1,8 @@
 
 # Weekly Progress :
 
-* Monday, February 28 , 2022: I am working on proxy errors when we connect the front end and backend 
+* Tuesday, March 1, 2022: I have installed cors in my backend, and trying to run the app in the server there are still errors and got help from Priyanka and it run successfully and we have deployed it to Heroku
+* Monday, February 28, 2022: I am working on proxy errors when we connect the front end and backend 
 
 * Sunday, February 27, 2022: Successfully pushed both frontend and backend to GitHub.
 
@@ -15,7 +16,7 @@
 
 * Sunday, February 20, 2022: Connection to MongoDB was a success
 
-* Friday, February 18, 2022: Working on Autho for the app that we are building
+* Friday, February 18, 2022: Working on Auto for the app that we are building
 
 * Wednesday, February 16, 2022: Still trying to fix the issues with Github
 
