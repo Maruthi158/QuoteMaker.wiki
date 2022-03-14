@@ -1,7 +1,14 @@
 
 # Weekly Progress :
 
+* Monday, March 14, 2022: I am trying to create the login with Autho so that we could have only a login page to our application where it is going to provide the authentication also.
+
+* Friday, March 4, 2022: I am Working on the beta release where I have created a tag and released the version for the beta version but still working on the register page
+
+* Thursday, March 3, 2022: Still working to fix the issues in the register page and working on the badges and I have included the respective code badges in the Readme file
+
 * Tuesday, March 1, 2022: I have installed cors in my backend, and trying to run the app in the server there are still errors and got help from Priyanka and it run successfully and we have deployed it to Heroku
+
 * Monday, February 28, 2022: I am working on proxy errors when we connect the front end and backend 
 
 * Sunday, February 27, 2022: Successfully pushed both frontend and backend to GitHub.
