@@ -1,4 +1,8 @@
 ## Tracking weekly progress:
+* **Tuesday March 22 2022** --> I am working on the register page and somehow i am not able to view the page I am working on this since past week still not able to figure out the issue.
+
+* **Friday March 04 2022** --> I and my teammate had a team meeting  figured out on how to have a create a login page and validate credentials from the backend for login functionality
+
 * **Tuesday March 01 2022** --> I and my teammate had a team meeting and figured out on how to have a connectivity with backend and frontend
 
 * **Monday February 28 2022** --> I have worked on the myQuotes to retrieve all the quotes into the frontend.
