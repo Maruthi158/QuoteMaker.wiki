@@ -1,6 +1,14 @@
 
 # Weekly Progress :
 
+* Sunday, March 20, 2022: Still facing issues in the Login Page and we are trying the resolve the issues and we are trying to fix the errors by following some of the websites like stack overflow.
+
+* Saturday, March 19, 2022: Working on how to hover the single quote independently
+
+* Friday, March 18, 2022: I and Priyanka have started the implementation for the CRUD operations and we have created some of the pages in the frontend and we have stared working on it
+
+* Wednesday, March 16, 2022: I am still working on the Register page where we are unable to get the data from the backend
+
 * Monday, March 14, 2022: I am trying to create the login with Autho so that we could have only a login page to our application where it is going to provide the authentication also.
 
 * Friday, March 4, 2022: I am Working on the beta release where I have created a tag and released the version for the beta version but still working on the register page
