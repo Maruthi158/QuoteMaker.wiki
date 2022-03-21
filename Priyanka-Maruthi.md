@@ -1,4 +1,11 @@
 ## Tracking weekly progress:
+
+* **Sunday  March 18 2022** --> I am working on the Register page where we are trying to use the Auth0 and implement the project
+
+* **Saturday March 18 2022** --> I started working on the CRUD operations where it is the extension of our project
+
+* **Thursday March 18 2022** --> I am working on the register page where we are getting errors and we are trying to resolve those errors
+
 * **Tuesday March 16 2022** --> I am working on the register page and somehow i am not able to view the page I am working on this since past week still not able to figure out the issue.
 
 * **Friday March 04 2022** --> I and my teammate had a team meeting  figured out on how to have a create a login page and validate credentials from the backend for login functionality
