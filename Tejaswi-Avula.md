@@ -1,6 +1,10 @@
 
 # Weekly Progress :
 
+* Wednesday, March 22, 2022: I am referring some of the documentation sites for doing testing and documentation to our project
+
+* Monday, March 21, 2022: Working on Autho where we are getting error when we try to deploy the code in heroku
+
 * Sunday, March 20, 2022: Still facing issues in the Login Page and we are trying the resolve the issues and we are trying to fix the errors by following some of the websites like stack overflow.
 
 * Saturday, March 19, 2022: Working on how to hover the single quote independently
