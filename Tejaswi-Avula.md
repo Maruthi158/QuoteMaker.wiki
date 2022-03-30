@@ -1,7 +1,15 @@
 
 # Weekly Progress :
 
-* Wednesday, March 22, 2022: I am referring some of the documentation sites for doing testing and documentation to our project
+* Tuesday, March 29, 2022: I have started doing swagger it is running locally in my system I am trying to implement it dynamically
+
+* Monday, March 28, 2022: We have successfully implemented the Auto even in Heroku we have missed out giving some variables in Heroku config
+
+* Sunday, March 27, 2022: Still facing issues like we are getting H10 and H12 errors when we have deployed in to Heroku
+
+* Saturday, March 26, 2022: We have implemented Autho in our application but still facing issues while we deploy our app in the heroku
+
+* Wednesday, March 23, 2022: I am referring some of the documentation sites for doing testing and documentation to our project
 
 * Monday, March 21, 2022: Working on Autho where we are getting error when we try to deploy the code in heroku
 
