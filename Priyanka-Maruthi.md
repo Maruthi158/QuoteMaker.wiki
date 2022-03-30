@@ -1,8 +1,15 @@
 ## Tracking weekly progress:
+* **Tuesday  March 29 2022** --> I and my team has tried the verify the setup of clientid and secret key with the github and auth0 integration upon suggestion by Dr.Case and tried to fix it .We have successfully implemented it.
 
-* **Sunday  March 18 2022** --> I am working on the Register page where we are trying to use the Auth0 and implement the project
+* **Monday  March 28 2022** --> I and my team has successfully deployed the app to heroku without any issues but were facing Auth0 configuration issues and not able to login via github and trying to figure out how to run it successfully.
 
-* **Saturday March 18 2022** --> I started working on the CRUD operations where it is the extension of our project
+* **Saturday  March 26 2022** --> I and my team has resolved all the issues to run the project successfully with crud operations and tried to deploy it in heroku but were facing H12 error  for frontend in heroku deployment
+
+* **Friday  March 25 2022** --> I am working on the issues to implement  Register page where we are trying to use the Auth0 and implement the project
+
+* **Monday  March 21 2022** --> I am working on the Register page where we are trying to use the Auth0 and implement the project
+
+* **Friday March 18 2022** --> I started working on the CRUD operations where it is the extension of our project
 
 * **Thursday March 18 2022** --> I am working on the register page where we are getting errors and we are trying to resolve those errors
 
