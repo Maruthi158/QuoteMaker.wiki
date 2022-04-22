@@ -1,4 +1,26 @@
 ## Tracking weekly progress:
+* Thursday, April 20, 2022:I have completed the required steps to finally release the project with latest version.
+
+* Wednesday, April 19, 2022:Finally I and my teammate has successfully completed the project and presented it in the class.
+
+* Sunday, April 16, 2022: I and my team are yet to complete on test cases and documentation. We are trying to figure out on how to fix the issues with testing.
+
+* Tuesday, April 12, 2022: I and  my team tried to implement the application using storyboard and we are trying it to be done using different platforms like mocha, chai but not yet  working still
+
+* Monday, April 11, 2022: As an alternative solution I and my team has thought of implementing the application on a sample project where we could get all the test cases done and started implementing the documentation on our application like we are trying to figure out what should be used.
+
+* Sunday, April 10, 2022: I and my team are still facing issues with the implementation of test cases we need to figure it out as time is running out for the presentation
+
+* Thursday, April 7, 2022: I and Priyanka were still trying to figure out the site for documentation because we are trying to implement it in the basic application app and trying to figure out 
+
+* Wednesday, April 6, 2022: I and my team are working on issues has been resolved when we are trying to do swagger on the sample application
+
+* Monday, April 4, 2022: I and my team are trying to implementing testcases for our application but we notice all the testcases are failing
+
+* Saturday, April 2, 2022: I and my team mate has worked some of the issues for the swagger when we are hosting our application it is still showing us time out for having a continuous loop
+
+* Thursday, March 31, 2022: I am  working on a implementing swagger and I have started looking into the documentation of our application
+
 * **Tuesday  March 29 2022** --> I and my team has tried the verify the setup of clientid and secret key with the github and auth0 integration upon suggestion by Dr.Case and tried to fix it .We have successfully implemented it.
 
 * **Monday  March 28 2022** --> I and my team has successfully deployed the app to heroku without any issues but were facing Auth0 configuration issues and not able to login via github and trying to figure out how to run it successfully.
