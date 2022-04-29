@@ -1,7 +1,8 @@
 1. we are evaluating **GDP2-Sec1-08 Bills On Time (Shabnam Shaik, Gahana Swetha)**
    They developed a process that has the login page . We could sign up and login and their app is up to the requirements.
    we have reviewed their app by :[https://github.com/ShabnamShaikk/billsOnTime](https://github.com/ShabnamShaikk/billsOnTime)
-   [https://github.com/Maruthi158/QuoteMaker/blob/main/Screenshot%20(143).png](Image1)
+   ![](https://github.com/Maruthi158/QuoteMaker/blob/main/Screenshot%20(143).png](https://github.com/Maruthi158/QuoteMaker/blob/main/Screenshot%20(143).png)
+
 
 
 2. When we did login page and We have came across this story where they have met this requirement display hi,firstname lastname from database instead 
